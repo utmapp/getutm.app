@@ -237,7 +237,7 @@ main { max-width: 1200px; margin: 0 auto; }
   .brand span { font-size: 20px; }
   .site-nav { font-size: 14px; }
   .site-nav a { padding: 8px 10px; }
-  .site-nav .nav-changes { display: none; }
+  .site-nav .nav-changes, .site-nav .nav-games { display: none; }
   .site-nav .nav-download { padding: 9px 14px; margin-left: 4px; }
 
   .hero { padding-top: 28px; }
